@@ -1,15 +1,15 @@
 print("""
- ▄▄▄▄▄▄▄  ▄  ▄▄                                                  
-███▀▀▀▀▀ ▀   ██    ▀▀                                            
-███▄▄   ▀▀█▄ ████▄ ██  ▄███▄                                     
-███▀▀  ▄█▀██ ██ ██ ██  ██ ██                                     
-███    ▀█▄██ ████▀ ██▄ ▀███▀                                     
-
- ▄▄▄▄▄▄▄                                                         
-█████▀▀▀  ██                      ██                             
- ▀████▄  ▀██▀▀ ████▄ ▄█▀█▄ ▄█▀█▄ ▀██▀▀ ██   ██ ▄█▀█▄  ▀▀█▄ ████▄ 
-   ▀████  ██   ██ ▀▀ ██▄█▀ ██▄█▀  ██   ██ █ ██ ██▄█▀ ▄█▀██ ██ ▀▀ 
-███████▀  ██   ██    ▀█▄▄▄ ▀█▄▄▄  ██    ██▀██  ▀█▄▄▄ ▀█▄██ ██    
+███    ███ ██   ██                                                                  
+████  ████ ██   ██                                                                  
+██ ████ ██ ███████                                                                  
+██  ██  ██ ██   ██                                                                  
+██      ██ ██   ██                                                                  
+                                                                                    
+███████ ████████ ██████  ███████ ███████ ████████ ██     ██ ███████  █████  ██████  
+██         ██    ██   ██ ██      ██         ██    ██     ██ ██      ██   ██ ██   ██ 
+███████    ██    ██████  █████   █████      ██    ██  █  ██ █████   ███████ ██████  
+     ██    ██    ██   ██ ██      ██         ██    ██ ███ ██ ██      ██   ██ ██   ██ 
+███████    ██    ██   ██ ███████ ███████    ██     ███ ███  ███████ ██   ██ ██   ██ 
 """)
 # Gestão de Stocks – Moda em Rede: aplicação de consola que permite a uma cadeia de lojas de roupa consultar o stock, registar entradas de mercadoria e vendas, transferir artigos entre lojas e ver estatísticas e alertas de stock baixo.
 # Os dados estão guardados em duas listas (lojas e artigos) e numa matriz (lista de listas) onde cada linha é uma loja e cada coluna é um artigo.
@@ -29,7 +29,7 @@ def mostrar_titulo(texto):
 
 def mostrar_menu():
     """Mostra as opções do menu principal."""
-    mostrar_titulo("FÁBIO STREETWEAR - GESTÃO DE STOCKS")
+    mostrar_titulo("MH STREETWEAR - GESTÃO DE STOCKS")
     print("  1 - Consultar stock")
     print("  2 - Registar entrada de mercadoria")
     print("  3 - Registar venda")
